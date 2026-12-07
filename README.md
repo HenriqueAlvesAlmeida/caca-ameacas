@@ -15,6 +15,8 @@
 
 </div>
 
+<p align="center"><img src="docs/captura-coisas-estranhas.png" alt="Caça-Ameaças" width="820"/></p>
+
 ## 💡 Por que este projeto existe
 
 Depois de passar por uma invasão, ficou claro para mim que o antivírus sozinho não mostra tudo: o que mais incomoda é aquilo que fica escondido e volta toda vez que o PC liga - uma tarefa agendada, um proxy trocado, uma extensão forçada no navegador. Eu queria uma ferramenta que mostrasse isso de forma clara e deixasse eu decidir o que remover, com volta atrás se precisar.
@@ -33,6 +35,12 @@ Fazer uma faxina completa no Windows em poucos cliques: remover vírus conhecido
 - Nota ALTO / MÉDIO / BAIXO para cada item, com base no local, nome, assinatura digital e linha de comando
 - Quarentena com restauração e consulta ao VirusTotal só pelo hash
 - Aba *Limpeza*: temporários, cache dos navegadores, restos do Windows Update e mais
+
+## 📸 Capturas de tela
+
+<p align="center">
+  <img src="docs/captura-inicio.png" width="400"/>
+</p>
 
 ## 🛠️ Feito com
 
